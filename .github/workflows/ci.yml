@@ -25,7 +25,7 @@ jobs:
           java-version: '21'
       # Caches Gradle downloads and checks gradle-wrapper.jar against the
       # official checksums, so a tampered wrapper can't run in CI.
-      - uses: gradle/actions/setup-gradle@v5
+      - uses: gradle/actions/setup-gradle@v6
       # GitHub-hosted runners have Docker, so the Testcontainers tests run as-is.
       - run: ./gradlew build
       - uses: actions/upload-artifact@v7
