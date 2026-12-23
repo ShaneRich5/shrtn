@@ -28,7 +28,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v5
       # GitHub-hosted runners have Docker, so the Testcontainers tests run as-is.
       - run: ./gradlew build
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: failure()
         with:
           name: test-reports
